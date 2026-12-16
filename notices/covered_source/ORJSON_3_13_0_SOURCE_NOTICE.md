@@ -1,0 +1,7 @@
+# orjson 3.13.0 source availability
+
+The shipped `orjson/orjson.cp314-win_amd64.pyd` has SHA-256 `7883a2e232c8e5e426f991178f127cded864e55af5e0aae42e3cdce2de780345`. It matches the extension in the official PyPI `orjson-3.13.0-cp314-cp314-win_amd64.whl` byte for byte; that wheel's SHA-256 is `6adcaa85d79977659a448b4123a88eb33511a11ed2db243535ad7ea88a6668e0`. ReLens did not change this extension.
+
+Recipients can obtain the versioned source from the [official orjson 3.13.0 PyPI release](https://pypi.org/project/orjson/3.13.0/) or the [upstream 3.13.0 tag](https://github.com/ijl/orjson/releases/tag/3.13.0). The official `orjson-3.13.0.tar.gz` source archive has SHA-256 `d1de5eb04485110c5da4c657e49168995d55e076b1ce60f1a042e254f4186c4f` and includes Rust `src/`, `Cargo.lock`, `pyproject.toml` and the three license texts. The same MPL 2.0, Apache 2.0 and MIT license texts are retained at `../backend/orjson-3.13.0/`.
+
+The installed metadata declares `MPL-2.0 AND (Apache-2.0 OR MIT)`. This notice identifies available versioned source for the unmodified upstream wheel component as required for executable-form MPL distribution. The [MPL 2.0 Section 3.2](https://www.mozilla.org/en-US/MPL/2.0/) calls for source availability and a notice telling recipients how to obtain it; it does not require an independent reproducible-build attestation. A byte-for-byte build correspondence has not been proved and is recorded as optional further assurance, not a separate license condition. This notice does not license ReLens application code.
