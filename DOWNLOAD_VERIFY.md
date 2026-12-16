@@ -5,7 +5,7 @@
 Private P5B candidate SHA-256, for internal review only:
 
 ```text
-de681de5083d2ab9203b2744edc50c5752237e1b68499ea51e133590da9c1d42  ReLens-AI-v1.2.0-Portable-Windows-x64-P5B-private.zip
+b4c69e1dfb25ca1789046aa0ab3ab978a362ca4a1d0ba292febd0c5c835ba883  ReLens-AI-v1.2.0-Portable-Windows-x64-P5B-private.zip
 ```
 
 On Windows, after obtaining the publisher-approved archive, run:
