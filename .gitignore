@@ -1,0 +1,10 @@
+# Distribution documentation only; release assets need separate approval.
+*.zip
+*.exe
+*.dll
+*.pyd
+*.sqlite3
+*.log
+*.env
+__pycache__/
+data/

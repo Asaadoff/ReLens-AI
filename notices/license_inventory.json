@@ -1,0 +1,801 @@
+{
+  "backend": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "license": "MIT",
+      "files": [
+        "backend/annotated-doc-0.0.7/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "license": "MIT",
+      "files": [
+        "backend/annotated-types-0.8.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "license": "MIT",
+      "files": [
+        "backend/anyio-4.16.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0",
+      "license": "MIT",
+      "files": [
+        "backend/attrs-26.1.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "bcrypt",
+      "version": "5.1.0",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/bcrypt-5.1.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0",
+      "license": "MIT License",
+      "files": [
+        "backend/beautifulsoup4-4.15.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "license": "MPL-2.0",
+      "files": [
+        "backend/certifi-2026.11.20/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "license": "MIT",
+      "files": [
+        "backend/charset-normalizer-3.5.3/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "chromadb",
+      "version": "1.5.9",
+      "license": "undetermined",
+      "files": [
+        "backend/chromadb-1.5.9/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "license": "BSD-3-Clause",
+      "files": [
+        "backend/click-8.5.1/licenses/LICENSE.txt"
+      ],
+      "gap": null
+    },
+    {
+      "name": "defusedxml",
+      "version": "0.7.1",
+      "license": "PSFL",
+      "files": [
+        "backend/defusedxml-0.7.1/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "fastapi",
+      "version": "0.165.1",
+      "license": "MIT",
+      "files": [
+        "backend/fastapi-0.165.1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "googleapis-common-protos",
+      "version": "1.76.0",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/googleapis-common-protos-1.76.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "grpcio",
+      "version": "1.86.0",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/grpcio-1.86.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "license": "MIT",
+      "files": [
+        "backend/h11-0.16.0/licenses/LICENSE.txt"
+      ],
+      "gap": null
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "license": "BSD-3-Clause",
+      "files": [
+        "backend/httpcore-1.0.9/licenses/LICENSE.md"
+      ],
+      "gap": null
+    },
+    {
+      "name": "httptools",
+      "version": "0.9.0",
+      "license": "MIT",
+      "files": [
+        "backend/httptools-0.9.0/licenses/LICENSE",
+        "backend/httptools-0.9.0/licenses/vendor/http-parser/LICENSE-MIT",
+        "backend/httptools-0.9.0/licenses/vendor/llhttp/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "license": "BSD-3-Clause",
+      "files": [
+        "backend/httpx-0.29.0/licenses/LICENSE.md"
+      ],
+      "gap": null
+    },
+    {
+      "name": "idna",
+      "version": "3.21",
+      "license": "BSD-3-Clause",
+      "files": [
+        "backend/idna-3.21/licenses/LICENSE.md"
+      ],
+      "gap": null
+    },
+    {
+      "name": "importlib_resources",
+      "version": "7.1.0",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/importlib_resources-7.1.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0",
+      "license": "MIT",
+      "files": [
+        "backend/jsonschema-4.26.0/licenses/COPYING"
+      ],
+      "gap": null
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "license": "MIT",
+      "files": [
+        "backend/jsonschema-specifications-2025.9.1/licenses/COPYING"
+      ],
+      "gap": null
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "license": "undetermined",
+      "files": [
+        "backend/markdown-it-py-4.3.0/licenses/LICENSE",
+        "backend/markdown-it-py-4.3.0/licenses/LICENSE.markdown-it"
+      ],
+      "gap": null
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "license": "undetermined",
+      "files": [
+        "backend/mdurl-0.1.2/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "files": [
+        "backend/numpy-2.5.5/licenses/LICENSE.txt",
+        "backend/numpy-2.5.5/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+        "backend/numpy-2.5.5/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+        "backend/numpy-2.5.5/licenses/numpy/_core/src/highway/LICENSE",
+        "backend/numpy-2.5.5/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+        "backend/numpy-2.5.5/licenses/numpy/_core/src/umath/svml/LICENSE",
+        "backend/numpy-2.5.5/licenses/numpy/fft/pocketfft/LICENSE.md",
+        "backend/numpy-2.5.5/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+        "backend/numpy-2.5.5/licenses/numpy/ma/LICENSE",
+        "backend/numpy-2.5.5/licenses/numpy/random/LICENSE.md",
+        "backend/numpy-2.5.5/licenses/numpy/random/src/distributions/LICENSE.md",
+        "backend/numpy-2.5.5/licenses/numpy/random/src/mt19937/LICENSE.md",
+        "backend/numpy-2.5.5/licenses/numpy/random/src/pcg64/LICENSE.md",
+        "backend/numpy-2.5.5/licenses/numpy/random/src/philox/LICENSE.md",
+        "backend/numpy-2.5.5/licenses/numpy/random/src/sfc64/LICENSE.md",
+        "backend/numpy-2.5.5/licenses/numpy/random/src/splitmix64/LICENSE.md"
+      ],
+      "gap": null
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/opentelemetry-api-1.46.1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-common",
+      "version": "0.67b1",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/opentelemetry-exporter-otlp-common-0.67b1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-proto-common",
+      "version": "1.46.1",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/opentelemetry-exporter-otlp-proto-common-1.46.1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "opentelemetry-exporter-otlp-proto-grpc",
+      "version": "1.46.1",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/opentelemetry-exporter-otlp-proto-grpc-1.46.1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "opentelemetry-proto",
+      "version": "1.46.1",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/opentelemetry-proto-1.46.1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "opentelemetry-sdk",
+      "version": "1.46.1",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/opentelemetry-sdk-1.46.1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "opentelemetry-semantic-conventions",
+      "version": "0.67b1",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/opentelemetry-semantic-conventions-0.67b1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "orjson",
+      "version": "3.13.0",
+      "license": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+      "files": [
+        "backend/orjson-3.13.0/licenses/LICENSE-APACHE",
+        "backend/orjson-3.13.0/licenses/LICENSE-MIT",
+        "backend/orjson-3.13.0/licenses/LICENSE-MPL-2.0"
+      ],
+      "gap": null
+    },
+    {
+      "name": "overrides",
+      "version": "7.7.0",
+      "license": "Apache License, Version 2.0",
+      "files": [
+        "backend/overrides-7.7.0/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "files": [
+        "backend/packaging-26.4/licenses/LICENSE",
+        "backend/packaging-26.4/licenses/LICENSE.APACHE",
+        "backend/packaging-26.4/licenses/LICENSE.BSD"
+      ],
+      "gap": null
+    },
+    {
+      "name": "protobuf",
+      "version": "7.36.2",
+      "license": "3-Clause BSD License",
+      "files": [
+        "backend/protobuf-7.36.2/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "pybase64",
+      "version": "1.5.2",
+      "license": "BSD-2-Clause",
+      "files": [
+        "backend/pybase64-1.5.2/licenses/LICENSE",
+        "backend/pybase64-1.5.2/licenses/base64/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "license": "MIT",
+      "files": [
+        "backend/pydantic-2.14.4/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "pydantic-settings",
+      "version": "2.16.4",
+      "license": "MIT",
+      "files": [
+        "backend/pydantic-settings-2.16.4/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "license": "MIT",
+      "files": [
+        "backend/pydantic_core-2.50.5/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "license": "BSD-2-Clause",
+      "files": [
+        "backend/Pygments-2.21.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "pyinstaller",
+      "version": "6.22.3",
+      "license": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+      "files": [
+        "backend/pyinstaller-6.22.3/licenses/COPYING.txt"
+      ],
+      "gap": null
+    },
+    {
+      "name": "PyPika",
+      "version": "0.51.1",
+      "license": "Apache License Version 2.0",
+      "files": [
+        "backend/PyPika-0.51.1/licenses/LICENSE.txt"
+      ],
+      "gap": null
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "license": "MIT",
+      "files": [
+        "backend/pytest-9.2.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "python-dotenv",
+      "version": "1.2.4",
+      "license": "BSD-3-Clause",
+      "files": [
+        "backend/python-dotenv-1.2.4/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.34",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/python-multipart-0.0.34/licenses/LICENSE.txt"
+      ],
+      "gap": null
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "license": "MIT",
+      "files": [
+        "backend/PyYAML-6.0.4/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0",
+      "license": "MIT",
+      "files": [
+        "backend/referencing-0.37.0/licenses/COPYING"
+      ],
+      "gap": null
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/requests-2.34.2/licenses/LICENSE",
+        "backend/requests-2.34.2/licenses/NOTICE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "license": "MIT",
+      "files": [
+        "backend/rich-15.0.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "rpds-py",
+      "version": "2026.9.1",
+      "license": "MIT",
+      "files": [
+        "backend/rpds-py-2026.9.1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "license": "MIT",
+      "files": [
+        "backend/setuptools-84.2.1/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/packaging-26.3.dist-info/licenses/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+        "backend/setuptools-84.2.1/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+        "backend/setuptools-84.2.1/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+        "backend/setuptools-84.2.1/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+        "backend/setuptools-84.2.1/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE",
+        "backend/setuptools-84.2.1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "soupsieve",
+      "version": "4.1.4",
+      "license": "MIT",
+      "files": [
+        "backend/soupsieve-4.1.4/licenses/LICENSE.md"
+      ],
+      "gap": null
+    },
+    {
+      "name": "SQLAlchemy",
+      "version": "2.1.10",
+      "license": "MIT",
+      "files": [
+        "backend/SQLAlchemy-2.1.10/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "license": "BSD-3-Clause",
+      "files": [
+        "backend/starlette-1.10.0/licenses/LICENSE.md"
+      ],
+      "gap": null
+    },
+    {
+      "name": "swagger_ui_bundle",
+      "version": "1.1.0",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/swagger_ui_bundle-1.1.0/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "tenacity",
+      "version": "9.2.1",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/tenacity-9.2.1/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "license": "MIT",
+      "files": [
+        "backend/typing-inspection-0.4.5/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "license": "PSF-2.0",
+      "files": [
+        "backend/typing_extensions-4.16.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "license": "Apache-2.0",
+      "files": [
+        "backend/tzdata-2026.6/licenses/LICENSE",
+        "backend/tzdata-2026.6/licenses/licenses/LICENSE_APACHE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "license": "MIT",
+      "files": [
+        "backend/urllib3-2.8.0/licenses/LICENSE.txt"
+      ],
+      "gap": null
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.55.0",
+      "license": "BSD-3-Clause",
+      "files": [
+        "backend/uvicorn-0.55.0/licenses/LICENSE.md"
+      ],
+      "gap": null
+    },
+    {
+      "name": "watchfiles",
+      "version": "1.3.0",
+      "license": "MIT",
+      "files": [
+        "backend/watchfiles-1.3.0/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "websockets",
+      "version": "17.4",
+      "license": "BSD-3-Clause",
+      "files": [
+        "backend/websockets-17.4/licenses/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "CPython",
+      "version": "3.14.3",
+      "license": "PSF and included-library notices",
+      "files": [
+        "runtime/CPython-3.14.3-LICENSE.txt"
+      ],
+      "gap": null
+    }
+  ],
+  "frontend": [
+    {
+      "name": "@codemirror/commands",
+      "version": "6.11.2",
+      "license": "MIT",
+      "files": [
+        "frontend/@codemirror__commands-6.11.2/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@codemirror/language",
+      "version": "6.13.1",
+      "license": "MIT",
+      "files": [
+        "frontend/@codemirror__language-6.13.1/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@codemirror/legacy-modes",
+      "version": "6.5.5",
+      "license": "MIT",
+      "files": [
+        "frontend/@codemirror__legacy-modes-6.5.5/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@codemirror/search",
+      "version": "6.7.3",
+      "license": "MIT",
+      "files": [
+        "frontend/@codemirror__search-6.7.3/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@codemirror/state",
+      "version": "6.7.6",
+      "license": "MIT",
+      "files": [
+        "frontend/@codemirror__state-6.7.6/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@codemirror/streamparser",
+      "version": "6.0.0",
+      "license": "MIT",
+      "files": [
+        "frontend/@codemirror__streamparser-6.0.0/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@codemirror/view",
+      "version": "6.44.2",
+      "license": "MIT",
+      "files": [
+        "frontend/@codemirror__view-6.44.2/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@lezer/common",
+      "version": "1.5.7",
+      "license": "MIT",
+      "files": [
+        "frontend/@lezer__common-1.5.7/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@lezer/highlight",
+      "version": "1.2.5",
+      "license": "MIT",
+      "files": [
+        "frontend/@lezer__highlight-1.2.5/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@lezer/lr",
+      "version": "1.4.13",
+      "license": "MIT",
+      "files": [
+        "frontend/@lezer__lr-1.4.13/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "@marijn/find-cluster-break",
+      "version": "1.0.4",
+      "license": "MIT",
+      "files": [
+        "frontend/@marijn__find-cluster-break-1.0.4/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "crelt",
+      "version": "1.0.7",
+      "license": "MIT",
+      "files": [
+        "frontend/crelt-1.0.7/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "lucide-react",
+      "version": "1.87.0",
+      "license": "ISC",
+      "files": [
+        "frontend/lucide-react-1.87.0/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "files": [
+        "frontend/react-19.3.1/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "files": [
+        "frontend/react-dom-19.3.1/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "files": [
+        "frontend/scheduler-0.28.0/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "style-mod",
+      "version": "4.1.5",
+      "license": "MIT",
+      "files": [
+        "frontend/style-mod-4.1.5/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "tailwindcss",
+      "version": "4.3.5",
+      "license": "MIT",
+      "files": [
+        "frontend/tailwindcss-4.3.5/LICENSE"
+      ],
+      "gap": null
+    },
+    {
+      "name": "w3c-keyname",
+      "version": "2.2.8",
+      "license": "MIT",
+      "files": [
+        "frontend/w3c-keyname-2.2.8/LICENSE"
+      ],
+      "gap": null
+    }
+  ]
+}
