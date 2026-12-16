@@ -5,7 +5,7 @@
 Private P5C candidate SHA-256, for internal review only:
 
 ```text
-a0c23297a77b3e425ce9e194ba7838206752ff39cb43ddf44d2f3a184f8b299b  ReLens-AI-v1.2.0-Portable-Windows-x64-P5C-private.zip
+3ac81c6a439439480d0ea315a08adeab4bf6a099c38f5c4e0dc900a4b73d2478  ReLens-AI-v1.2.0-Portable-Windows-x64-P5C-private.zip
 ```
 
 On Windows, after obtaining the publisher-approved archive, run:
