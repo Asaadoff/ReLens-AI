@@ -5,6 +5,7 @@ ReLens AI compares HTTP responses that **you paste or import** for authorized ma
 ## Requirements and start
 
 - Windows x64 with a modern browser. This candidate was tested on Windows 11 x64; Windows 10 and clean-machine compatibility remain unverified. A standard user account sufficed on the test workstation.
+- The [Microsoft Visual C++ Redistributable 2015–2022 x64](https://aka.ms/vc14/vc_redist.x64.exe) must already be installed. This ZIP does not include its system runtime DLLs. Obtain it from Microsoft if missing; do not use an unofficial DLL download site. The ZIP still needs no separate Python or Node.js installation.
 - Extract the entire ZIP with File Explorer's **Extract All**. Keep `ReLens AI.exe`, its companion files and `resources` together. Double-click `ReLens AI.exe` inside the extracted `ReLens AI` folder. Do not run it from inside the ZIP.
 - No separate Python or Node.js installation is required. The application is unsigned. Windows may warn or block an unfamiliar app; verify the archive checksum and source with the publisher, and follow your organization's security policy. Do not disable Windows security or antivirus to run it.
 - The small control window displays the local address. **Open again** opens that address in the default browser; **Copy address** copies it. **Stop and exit** shuts down this instance. Closing only the browser tab does not stop the local app.

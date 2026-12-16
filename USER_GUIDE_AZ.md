@@ -5,6 +5,7 @@ ReLens AI icazəli əl testləri üçün **sizin yapışdırdığınız və ya i
 ## Tələblər və başlatma
 
 - Müasir brauzeri olan Windows x64. Bu namizəd Windows 11 x64-də yoxlanıb; Windows 10 və təmiz kompüter uyğunluğu hələ təsdiqlənməyib. Sınaq kompüterində adi istifadəçi hesabı kifayət edib.
+- [Microsoft Visual C++ Redistributable 2015–2022 x64](https://aka.ms/vc14/vc_redist.x64.exe) əvvəlcədən quraşdırılmalıdır. ZIP sistem runtime DLL-lərini daxil etmir. Çatışmırsa, onu yalnız Microsoft-dan əldə edin; qeyri-rəsmi DLL saytlarından istifadə etməyin. Ayrıca Python və Node.js yenə də tələb olunmur.
 - ZIP arxivini File Explorer-də **Extract All** ilə tam açın. `ReLens AI.exe`, yan fayllar və `resources` qovluğu bir yerdə qalmalıdır. Açılmış `ReLens AI` qovluğunda exe faylını başladın. Proqramı ZIP-in içindən açmayın.
 - İstifadəçi üçün ayrıca Python və Node.js quraşdırılması tələb olunmur. Proqram rəqəmsal imzalanmayıb. Windows tanınmayan proqram barədə xəbərdarlıq edə və ya onu bloklaya bilər. Arxivin SHA-256 dəyərini və mənbəyini yayımlayan tərəflə yoxlayın, təşkilatınızın təhlükəsizlik qaydalarına əməl edin. Windows təhlükəsizliyini və antivirusu söndürməyin.
 - Kiçik idarəetmə pəncərəsi yerli ünvanı göstərir. **Open again** ünvanı brauzerdə açır, **Copy address** onu köçürür, **Stop and exit** isə bu proqram prosesini dayandırır. Təkcə brauzer vərəqini bağlamaq proqramı dayandırmır.
