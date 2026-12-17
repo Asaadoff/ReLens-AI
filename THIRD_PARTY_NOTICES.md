@@ -1,9 +1,9 @@
-# Third-party notices — private P5C candidate
+# Third-party notices — v1.2.0 release preparation
 
 The recipient notice set is in [notices](notices/THIRD_PARTY_NOTICES.md). It carries the collected license texts and versioned source locations for the actual private ZIP. The inventory may include build-environment packages absent from the ZIP; it is not a shipped-code SBOM.
 
-P5C removed every app-local Microsoft VC/UCRT DLL. The two modified NumPy 2.5.5 extensions now use the official system VC++ x64 Redistributable; see the [NumPy patch notice](notices/NUMPY_RUNTIME_PATCH.md). NumPy/OpenBLAS/LAPACK notices remain included. [orjson 3.13.0 source availability](notices/covered_source/ORJSON_3_13_0_SOURCE_NOTICE.md) identifies exact official wheel and source hashes and preserves MPL/Apache/MIT texts. The [Chroma source record](notices/covered_source/SOURCE_AVAILABILITY.md) identifies upstream versions but its complete native third-party notices remain open.
+P5C removed every app-local Microsoft VC/UCRT DLL. The two modified NumPy 2.5.5 extensions now use the official system VC++ x64 Redistributable; see the [NumPy patch notice](notices/NUMPY_RUNTIME_PATCH.md). NumPy/OpenBLAS/LAPACK notices remain included. [orjson 3.13.0 source availability](notices/covered_source/ORJSON_3_13_0_SOURCE_NOTICE.md) identifies exact official wheel and source hashes and preserves MPL/Apache/MIT texts. The [Chroma source record](notices/covered_source/CHROMADB_1_5_9_SOURCE_NOTICE.md) identifies exact MPL-covered source and staged license texts. Its complete native third-party notices remain open.
 
-[Knowledge attribution](KNOWLEDGE_ATTRIBUTION.md) identifies all 28 original files and 45 derived documents. The [proposed ReLens-held adaptation grant](notices/knowledge/DERIVED_MATERIAL_TERMS.md) needs explicit owner approval before external distribution. Original OWASP and MITRE rights remain separate from proprietary application rights. The draft application license is not effective.
+[Knowledge attribution](KNOWLEDGE_ATTRIBUTION.md) identifies all 28 original files and 45 derived documents. The [proposed ReLens-held adaptation grant](notices/knowledge/DERIVED_MATERIAL_TERMS.md) is approved under CC BY-SA 4.0. Original OWASP and MITRE rights remain separate from proprietary application rights. The application freeware terms are in [LICENSE.md](LICENSE.md).
 
 No public redistribution clearance is claimed. Keep the complete `notices/` directory with any future approved executable.

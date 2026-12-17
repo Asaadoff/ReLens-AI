@@ -1,4 +1,4 @@
-# ReLens AI 1.2.0 — portable Windows guide (private release candidate)
+# ReLens AI 1.2.0 — portable Windows guide 
 
 ReLens AI compares HTTP responses that **you paste or import** for authorized manual testing. It groups deterministic differences for review and can optionally use locally installed Ollama models and an included official-source knowledge index for AI interpretation. An observation or AI suggestion is not proof of a vulnerability; verify findings yourself. The application does not request a target website.
 
@@ -33,6 +33,7 @@ To uninstall, stop the app and delete its extracted program folder. That leaves 
 - **Model missing or incompatible:** check the two model names and the digest status shown by ReLens. A changed model requires a compatible future seed/build; no automatic pull or re-embedding occurs.
 - **Seed or profile incomplete/corrupt:** keep a backup and contact the publisher. The app refuses to replace existing knowledge or history silently.
 - **Browser does not open:** copy the address from the control window into your browser. The server listens only on `127.0.0.1`, and may choose another local port if 8000 is occupied.
-- **Windows blocks the executable:** verify provenance and checksum with the publisher and follow device policy. Signing and clean-machine acceptance are pending for this private candidate.
+- **Windows blocks the executable:** verify provenance and checksum with the publisher and follow device policy. The application is unsigned and clean-machine acceptance remains unverified.
 
 Use only response data from systems you are authorized to assess. Review deterministic evidence, source passages, rejection warnings and AI interpretation separately. Human verification remains your responsibility.
+

@@ -1,17 +1,13 @@
 # Download and SHA-256 verification
 
-**No public download is available yet.** The current private P5C candidate is named `ReLens-AI-v1.2.0-Portable-Windows-x64-P5C-private.zip`. A future publisher-approved release must provide the ZIP and its `.sha256` file from an authenticated channel, and must update this page if either byte changes. A checksum helps detect transfer errors or unexpected changes; it does not by itself authenticate a compromised publisher account.
+The v1.2.0 binary upload is pending completion of ChromaDB native third-party notices. When released, obtain both `ReLens-AI-v1.2.0-Portable-Windows-x64.zip` and `ReLens-AI-v1.2.0-Portable-Windows-x64.zip.sha256` from the [GitHub release](https://github.com/Asaadoff/ReLens-AI/releases/tag/v1.2.0). The checksum file will be generated from the exact final archive after all recipient notices are included.
 
-Private P5C candidate SHA-256, for internal review only:
-
-```text
-bae18e192c4665ca4b5f61da1a82f2ed0fd0aba35cfc796d9d844cb896cb0a59  ReLens-AI-v1.2.0-Portable-Windows-x64-P5C-private.zip
-```
-
-On Windows, after obtaining the publisher-approved archive, run:
+On Windows, run:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\ReLens-AI-v1.2.0-Portable-Windows-x64-P5C-private.zip
+Get-FileHash -Algorithm SHA256 .\ReLens-AI-v1.2.0-Portable-Windows-x64.zip
 ```
 
-Compare all 64 hexadecimal digits with the checksum published through the trusted release channel. If they differ, stop and obtain a fresh copy. Confirm the official [Microsoft Visual C++ Redistributable x64](https://aka.ms/vc14/vc_redist.x64.exe) is installed. Extract the **entire** ZIP, then launch `ReLens AI.exe` from the extracted `ReLens AI` folder. Do not run it inside the archive. Follow Windows and organizational security policy if an unsigned-app warning or block appears; do not disable protections.
+Compare all 64 hexadecimal digits with the release checksum. If they differ, stop and download a fresh copy. A matching checksum detects a changed transfer; verify that you are using the publisher's actual release page as well.
+
+Extract the **entire** ZIP and run `ReLens AI.exe` from the extracted `ReLens AI` folder. Do not run it inside the ZIP. Install the official [Microsoft VC++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) if missing. The unsigned application may trigger Windows or organization security checks; follow your device policy and do not disable protections.
