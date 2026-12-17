@@ -4,7 +4,7 @@
 
 ReLens AI is a free-to-use, closed-source Windows application for comparing HTTP responses supplied by an authorized manual tester. It records deterministic differences, groups related observations for review, and can optionally use local AI with exact passages from a bundled official-source knowledge index. Observations and model interpretations require human verification.
 
-> **Release status:** v1.2.0 publication is being prepared. The download will become available after third-party notices and owner terms are finalized.
+> **Release status:** v1.2.0 publication is being prepared. The download will become available after the ChromaDB native third-party notice record is completed and the final archive is verified.
 
 [**Download ReLens AI for Windows x64**](https://github.com/Asaadoff/ReLens-AI/releases/tag/v1.2.0)
 
