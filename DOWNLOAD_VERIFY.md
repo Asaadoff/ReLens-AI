@@ -1,6 +1,6 @@
 # Download and SHA-256 verification
 
-The v1.2.0 binary upload is pending completion of ChromaDB native third-party notices. When released, obtain both `ReLens-AI-v1.2.0-Portable-Windows-x64.zip` and `ReLens-AI-v1.2.0-Portable-Windows-x64.zip.sha256` from the [GitHub release](https://github.com/Asaadoff/ReLens-AI/releases/tag/v1.2.0). The checksum file will be generated from the exact final archive after all recipient notices are included.
+Obtain both `ReLens-AI-v1.2.0-Portable-Windows-x64.zip` and `ReLens-AI-v1.2.0-Portable-Windows-x64.zip.sha256` from the [v1.2.0 GitHub release](https://github.com/Asaadoff/ReLens-AI/releases/tag/v1.2.0). The checksum file covers the exact archive including recipient notices.
 
 On Windows, run:
 
