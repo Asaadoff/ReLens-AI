@@ -2,7 +2,7 @@
 
 This notice concerns independently licensed code in ChromaDB's Windows Rust extension. It does not license ReLens AI application source.
 
-The ReLens P5C extension and its CycloneDX SBOM match the files in the official `chromadb-1.5.9-cp39-abi3-win_amd64.whl` byte for byte. The official 1.5.9 source archive includes the Rust workspace, Python bindings and `Cargo.lock`. The following exact crate source archives have SHA-256 values matching that lockfile:
+The shipped extension and its CycloneDX SBOM match the files in the official `chromadb-1.5.9-cp39-abi3-win_amd64.whl` byte for byte. The official 1.5.9 source archive includes the Rust workspace, Python bindings and `Cargo.lock`. The following exact crate source archives have SHA-256 values matching that lockfile:
 
 | Component | Source Code Form | SHA-256 | License |
 | --- | --- | --- | --- |
@@ -13,6 +13,6 @@ The [ChromaDB 1.5.9 source archive](https://pypi.org/project/chromadb/1.5.9/) (S
 
 The SBOM also lists `htmlescape` 0.3.1 with an Apache 2.0 / MIT / MPL 2.0 alternative. Its [exact crate source](https://static.crates.io/crates/htmlescape/htmlescape-0.3.1.crate) has SHA-256 `e9025058dae765dee5070ec375f591e2ba14638c63feff74f13805a72e523163`. This distribution elects the Apache 2.0 alternative, using the accompanying Apache license text; it does not assert that `htmlescape` is MPL-covered.
 
-The Chroma source archive and crate archives are source availability references, not a claim that the Windows wheel has been independently reproduced. MPL 2.0 requires covered source availability and recipient instructions for executable distribution; it does not require independent byte-for-byte build reproduction. This notice does **not** resolve the separate incomplete native third-party copyright/license/NOTICE inventory.
+The Chroma source archive and crate archives are source availability references, not a claim that the Windows wheel has been independently reproduced. MPL 2.0 requires covered source availability and recipient instructions for executable distribution; it does not require independent byte-for-byte build reproduction. The portable ZIP also contains exact `colored`, `option-ext` and `faer` source archive copies, and the conservative recipient notice inventory, in `../chromadb-native-1.5.9/`.
 
 
